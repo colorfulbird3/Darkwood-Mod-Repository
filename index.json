@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Darkwood Guns",
+    "version": "1.6",
+    "author": "Savalige",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/Darkwood-Guns-1-1-6-1632460645.exe",
+    "kind": "Installer",
+    "sha256": "919E8464E79317746378882F8E33389D184091C0D7A77986B9FA937EAAF1A008",
+    "source": "https://www.nexusmods.com/darkwood/mods/1"
+  },
+  {
+    "id": 6,
+    "title": "Item stacks 999",
+    "version": "1.0",
+    "author": "NickPride (Nexus uploader Clanfear)",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/Stack-999-6-1-0-1602427479.exe",
+    "kind": "Installer",
+    "sha256": "D6AA2931A6530C274A26F8668DE0151D6C39186D50E37B69405CB55C416BDF4B",
+    "source": "https://www.nexusmods.com/darkwood/mods/6"
+  },
+  {
+    "id": 8,
+    "title": "360 Degrees Perspective",
+    "version": "0.0.1",
+    "author": "Kbvee",
+    "url": "https://www.nexusmods.com/darkwood/mods/8",
+    "kind": "Nexus only - replaces Assembly-CSharp.dll",
+    "sha256": "D1C91EBFF3399EAD713CDC5D566388A07BAC1BC134D515DA5D21D694FBB05667",
+    "source": "https://www.nexusmods.com/darkwood/mods/8"
+  },
+  {
+    "id": 9,
+    "title": "The Mighty Spoon",
+    "version": "1.0",
+    "author": "Savalige",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/Darkwood-Spoon-9-1-0-1637859818.exe",
+    "kind": "Installer",
+    "sha256": "291A88AFDEE3670FBBA4C19027C936F66F3D00E1A5C6F318516B9AD188F6429B",
+    "source": "https://www.nexusmods.com/darkwood/mods/9"
+  },
+  {
+    "id": 10,
+    "title": "Night Explorer",
+    "version": "1.0",
+    "author": "Savalige",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/NightExplorer-10-1-0-1673086012.zip",
+    "kind": "Plugin",
+    "sha256": "32DB6EFB291760D04D56C7A8A5E1266D9A9600BCC86AACF2206D80B4CA4DE1E4",
+    "source": "https://www.nexusmods.com/darkwood/mods/10"
+  },
+  {
+    "id": 24,
+    "title": "Darkwood Survival Plus (gameplay package only)",
+    "version": "DSPv1",
+    "author": "Tbonex28B",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/Darkwood-Survival-Plus-24-Anyv1-1731224486.rar",
+    "kind": "RAR with multiple plugins and a batch file",
+    "sha256": "31D21138FC92BEDCF80B1FB3DE9939E3667A27EF7E9E5EDD904C6B3327998DAC",
+    "source": "https://www.nexusmods.com/darkwood/mods/24"
+  },
+  {
+    "id": 27,
+    "title": "Darkwood Randomizer",
+    "version": "1.1.0",
+    "author": "Deliria (AnteDeliria)",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/Darkwood-Randomizer-v1.1.0-27-1-1-0-1735481136.zip",
+    "kind": "Plugin",
+    "sha256": "8182F94E6BFAD91098B381FCAEB5E6EB9E93311C4620876018A15FFAAA450166",
+    "source": "https://www.nexusmods.com/darkwood/mods/27"
+  },
+  {
+    "id": 28,
+    "title": "I would not be caught dead Vaulting",
+    "version": "1",
+    "author": "ShimmyShimmyAye77",
+    "url": "https://github.com/colorfulbird3/Darkwood-Mod-Repository/releases/download/catalog-1/Thy-Mod-28-1-1735749125.7z",
+    "kind": "7z plugin - vaulting kills the player",
+    "sha256": "52170C5AD0D739F3AFD7252167F4A1D346857F13078C235BCE150F67C0A461CE",
+    "source": "https://www.nexusmods.com/darkwood/mods/28"
+  }
+]
